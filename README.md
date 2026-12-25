@@ -78,5 +78,11 @@
 ---
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=florexdev&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
+
+---
+
+<p align="center">
   <i>"If it works on the first try, something is probably wrong."</i>
 </p>
